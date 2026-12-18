@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order &amp; Contact | Sunrise Bakery</title>
+  <meta name="description" content="Order a custom cake, book catering or ask Sunrise Bakery a question.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sunrise Bakery home">
+        <svg class="brand-sun" viewBox="0 0 40 24" aria-hidden="true" focusable="false">
+          <path d="M6 22a14 14 0 0 1 28 0Z" fill="currentColor"/>
+          <path d="M20 2v4M6 8l3 3M34 8l-3 3M1 22h38" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>Sunrise Bakery</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Open menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html" aria-current="page">Order &amp; Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro container" aria-labelledby="contact-title">
+      <p class="eyebrow">Orders &amp; enquiries</p>
+      <h1 id="contact-title">Let's bake something for you</h1>
+      <p class="lede">Order a custom cake, book a catering tray, or just ask us a question. We reply within one working day.</p>
+    </section>
+
+    <div class="contact-layout container">
+      <section class="form-card" aria-labelledby="form-title">
+        <h2 id="form-title">Send us a message</h2>
+        <p class="form-hint">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+        <form id="order-form" name="order-enquiry" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
+          <p class="visually-hidden">
+            <label for="bot-field">Leave this field empty</label>
+            <input id="bot-field" name="bot-field" tabindex="-1" autocomplete="off">
+          </p>
+
+          <div class="field">
+            <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+            <p class="error" id="name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone <span class="optional">(optional)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9 +()\-]{7,20}" aria-describedby="phone-error">
+              <p class="error" id="phone-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="enquiry">What can we help with? <span class="req" aria-hidden="true">*</span></label>
+              <select id="enquiry" name="enquiry" required aria-describedby="enquiry-error">
+                <option value="">Choose one</option>
+                <option value="custom-cake">Custom cake order</option>
+                <option value="catering">Catering or large order</option>
+                <option value="question">General question</option>
+              </select>
+              <p class="error" id="enquiry-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="pickup">Pickup date <span class="optional">(for orders)</span></label>
+              <input id="pickup" name="pickup" type="date" aria-describedby="pickup-help pickup-error">
+              <p class="help" id="pickup-help">Orders need at least 3 days' notice.</p>
+              <p class="error" id="pickup-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Your message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error" aria-live="polite"></p>
+          </div>
+
+          <button class="btn btn-primary btn-submit" type="submit">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <aside class="contact-info" aria-labelledby="info-title">
+        <h2 id="info-title">Find us</h2>
+        <address>
+          <strong>Sunrise Bakery</strong><br>
+          14 Market Lane<br>
+          Riverside
+        </address>
+        <p><a class="text-link" href="tel:+15550142233">(555) 014-2233</a><br>
+          <a class="text-link" href="mailto:hello@sunrisebakery.example">hello@sunrisebakery.example</a></p>
+        <h3>Opening hours</h3>
+        <ul class="hours-list">
+          <li><span>Mon</span><span>Closed</span></li>
+          <li><span>Tue &ndash; Fri</span><span>6am &ndash; 3pm</span></li>
+          <li><span>Sat</span><span>6am &ndash; 4pm</span></li>
+          <li><span>Sun</span><span>7am &ndash; 1pm</span></li>
+        </ul>
+        <figure class="info-photo">
+          <img src="/.netlify/images?url=/img/tart.jpg&amp;w=600&amp;fm=webp" alt="A berry tart topped with blueberries and raspberries on a ceramic plate" width="600" height="600" loading="lazy">
+        </figure>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Sunrise Bakery</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Order &amp; Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note">&copy; <span class="year">2026</span> Sunrise Bakery. Baked fresh, every morning.</p>
+    </div>
+  </footer>
+</body>
+</html>

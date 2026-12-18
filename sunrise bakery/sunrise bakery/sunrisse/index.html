@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunrise Bakery | Fresh bread &amp; pastries baked every morning</title>
+  <meta name="description" content="Sunrise Bakery is a small neighbourhood bakery baking sourdough, croissants and cakes fresh every morning from 6am.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Sunrise Bakery home">
+        <svg class="brand-sun" viewBox="0 0 40 24" aria-hidden="true" focusable="false">
+          <path d="M6 22a14 14 0 0 1 28 0Z" fill="currentColor"/>
+          <path d="M20 2v4M6 8l3 3M34 8l-3 3M1 22h38" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>Sunrise Bakery</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Open menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Order &amp; Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Dark mode</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Open from 6am, Tuesday to Sunday</p>
+          <h1 id="hero-title">Fresh bread, baked <em>every morning.</em></h1>
+          <p class="lede">We're a small local bakery. We make our bread, pastries and cakes by hand, right here in the kitchen behind the counter.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="menu.html">See today's menu</a>
+            <a class="btn btn-ghost" href="contact.html">Order a cake</a>
+          </div>
+             </div>
+        <figure class="hero-media">
+          <img src=c:\Users\Nii Odai\Downloads\source\img\hero.jpg 
+           width="1248" height="832">
+          </figure>
+      </div>
+    </section>
+
+    <section class="about container" aria-labelledby="about-title">
+      <figure class="about-media">
+        <img
+          src="/.netlify/images?url=/img/baker.jpg&amp;w=720&amp;fm=webp"
+          alt="Floury hands shaping a ball of bread dough on a wooden workbench"
+          width="720" height="901" loading="lazy">
+      </figure>
+      <div class="about-copy">
+        <p class="eyebrow">Our story</p>
+        <h2 id="about-title">Good bread, made with care.</h2>
+        <p>Sunrise Bakery started with a simple love for baking and a desire to share fresh, tasty treats with everyone. What began as a small idea has grown into a place where people can enjoy freshly made bread, cakes and pastries.</p>
+        <p>We believe good baking takes time and attention. That's why we prepare our products fresh every day, using care in everything we make. Whether you're stopping by for breakfast or picking up a treat, there's always something to enjoy.</p>
+        <a class="text-link" href="menu.html">Browse the full menu <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="favourites" aria-labelledby="fav-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Customer favourites</p>
+          <h2 id="fav-title">What goes first</h2>
+        </div>
+        <div class="fav-grid">
+          <article class="fav fav-large">
+            <img src="/.netlify/images?url=/img/sourdough.jpg&amp;w=800&amp;fm=webp" alt="A round country sourdough loaf with a scored, blistered crust and one slice cut to show the open crumb" width="800" height="800" loading="lazy">
+            <div class="fav-body">
+              <h3>Country Sourdough</h3>
+              <p>Our everyday loaf. Crackling crust, tangy open crumb.</p>
+            </div>
+          </article>
+          <article class="fav">
+            <img src="/.netlify/images?url=/img/croissant.jpg&amp;w=600&amp;fm=webp" alt="Three flaky butter croissants on a parchment-lined baking tray" width="600" height="600" loading="lazy">
+            <div class="fav-body">
+              <h3>Butter Croissant</h3>
+              <p>Laminated over three days.</p>
+            </div>
+          </article>
+          <article class="fav">
+            <img src="/.netlify/images?url=/img/cinnamon.jpg&amp;w=600&amp;fm=webp" alt="Soft cinnamon rolls in a dark baking tin topped with dripping cream cheese glaze" width="600" height="600" loading="lazy">
+            <div class="fav-body">
+              <h3>Cinnamon Swirl</h3>
+              <p>Saturdays only. Get here early.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit container" aria-labelledby="visit-title">
+      <div class="visit-copy">
+        <p class="eyebrow">Visit us</p>
+        <h2 id="visit-title">Come by while it's warm</h2>
+        <address>
+          14 Market Lane<br>
+          Riverside, next to the flower stall
+        </address>
+        <p><a class="text-link" href="tel:+15550142233">(555) 014-2233</a></p>
+      </div>
+      <table class="hours">
+        <caption>Opening hours</caption>
+        <tbody>
+          <tr><th scope="row">Monday</th><td>Closed</td></tr>
+          <tr><th scope="row">Tuesday &ndash; Friday</th><td>6:00am &ndash; 3:00pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>6:00am &ndash; 4:00pm</td></tr>
+          <tr><th scope="row">Sunday</th><td>7:00am &ndash; 1:00pm</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Sunrise Bakery</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Order &amp; Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note">&copy; <span class="year">2026</span> Sunrise Bakery. Baked fresh, every morning.</p>
+    </div>
+  </footer>
+</body>
+</html>
